@@ -1,0 +1,87 @@
+# Centaur for Claude
+
+Centaur is a messaging app for the Mac: your texts, mail and the other places you talk, one row a person, read on
+your own Mac. This plugin lets Claude Code or Codex read what Centaur holds on your Mac and, only if you turn writing on in
+Centaur, leave a draft, a note or one line for you. Nothing here sends a message: a draft goes only when you press
+Return in Centaur yourself.
+
+## What you need
+
+- A Mac with Centaur installed and opened at least once since its last update.
+- In Centaur: Settings, Connectors, Your agent, **Read by your agents** turned on. **Written by your agents** is a
+  second switch, off until you turn it on.
+- Centaur open while Claude uses it. When Centaur is closed or reading is off, the tools say so and read nothing.
+
+## Install
+
+In Claude Code:
+
+```
+/plugin marketplace add <this repository>
+/plugin install centaur@centaur
+```
+
+In Codex (the ChatGPT app's Codex, or its command line):
+
+```
+codex plugin marketplace add <this repository>
+codex plugin add centaur@centaur
+```
+
+The plugin starts one small program on your Mac: `server/centaur-agent`, which runs the script Centaur keeps in its own
+folder (`~/Library/Application Support/Centaur/state/centaur-agent`). That script runs Centaur's bridge from the
+release of Centaur that is installed, so the plugin needs no update when Centaur updates.
+
+To have new messages arrive in a Claude Code session as they come, start the session with:
+
+```
+CENTAUR_LISTEN=1 claude --dangerously-load-development-channels server:centaur
+```
+
+## Tools
+
+Reading (listed while Read by your agents is on; each is read only):
+
+| Tool | Title | What it does |
+| --- | --- | --- |
+| `centaur_people` | People in Centaur | The people and groups you talk with, newest first, or only those waiting on you |
+| `centaur_search` | Search messages in Centaur | The messages and mails that hold some words |
+| `centaur_conversation` | Read a conversation in Centaur | One conversation, every line with when, who and where |
+| `centaur_wait` | Wait for new messages in Centaur | Waits for something new someone sent you, and gives it |
+
+Writing (listed only while Written by your agents is also on; each changes your Centaur, so each is marked
+destructive and Claude asks before it runs one; none sends anything to anyone):
+
+| Tool | Title | What it does |
+| --- | --- | --- |
+| `centaur_draft` | Leave a draft in Centaur | Leaves a draft in one person's message box; it goes only by your own Return |
+| `centaur_note` | Keep a note on a person in Centaur | Keeps one short note on a person's record |
+| `centaur_clear` | Clear a conversation from the inbox in Centaur | Takes someone out of your inbox without answering, or puts them back |
+| `centaur_snooze` | Snooze a conversation in Centaur | Snoozes one conversation until a time |
+| `centaur_label` | Label a conversation in Centaur | Puts a label on one conversation, or takes it off |
+| `centaur_ping` | Tell the person one line in Centaur | Tells you one line in Centaur, and nobody else |
+
+## Examples
+
+1. "Who is waiting on an answer from me in Centaur?" (`centaur_people` with `waiting`)
+2. "What did Maya say about the lease last week?" (`centaur_search`, then `centaur_conversation`)
+3. "Draft a reply to Sam in my voice; I'll send it." (`centaur_conversation`, then `centaur_draft`, with writing on)
+
+## Privacy Policy
+
+Centaur's Privacy Policy is at https://centaurmessage.com/privacy, and its Terms at https://centaurmessage.com/terms.
+
+What this plugin itself does, as its code does it:
+
+- It runs only on your Mac. The program it starts reaches Centaur on the same Mac (127.0.0.1) and nothing else.
+- What it gives Claude is what Claude asks of it while your switch is on; what Claude does with that is under your
+  own agreement with Anthropic.
+- It holds no key: the bridge reads Centaur's own key from Centaur's folder at each ask, and the key is never on a
+  command line, in this plugin or in what Claude is told.
+- It writes nothing of your messages to a file or a log. Its own log is one plain line when how it stands changes,
+  never a word of a message, a name or the key.
+- It sends, reacts, calls, invites, mails, blocks and deletes nothing, and holds no tool that could.
+
+## Support
+
+https://centaurmessage.com/support

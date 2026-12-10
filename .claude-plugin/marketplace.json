@@ -1,0 +1,15 @@
+{
+  "name": "centaur",
+  "description": "Centaur, the messaging app on your Mac, for Claude Code.",
+  "owner": {
+    "name": "General Capability",
+    "url": "https://centaurmessage.com/support"
+  },
+  "plugins": [
+    {
+      "name": "centaur",
+      "source": "./",
+      "description": "Your messages in Centaur on this Mac, for Claude: read them, and leave drafts that only you send."
+    }
+  ]
+}

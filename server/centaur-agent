@@ -1,0 +1,11 @@
+#!/bin/sh
+# Centaur in Claude. This starts the one small script Centaur keeps in its own folder on this Mac, which runs
+# Centaur's bridge for your own agents (agent_bridge.py) inside the app, from the release that is running.
+# It holds no key and no code of Centaur's, and it reaches nothing but that script.
+for place in "$HOME/Library/Application Support/Centaur/state" "$HOME/Library/Application Support/GeneralCapability/centaur"; do
+  if [ -x "$place/centaur-agent" ]; then
+    exec "$place/centaur-agent" "$@"
+  fi
+done
+echo 'Centaur is not on this Mac, or has not been opened since it was updated. Open Centaur, then try again.' >&2
+exit 1

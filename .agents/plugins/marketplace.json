@@ -1,0 +1,16 @@
+{
+  "name": "centaur",
+  "plugins": [
+    {
+      "name": "centaur",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

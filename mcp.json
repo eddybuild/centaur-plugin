@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "centaur": {
+      "type": "stdio",
+      "command": "./server/centaur-agent",
+      "args": [],
+      "cwd": "."
+    }
+  }
+}

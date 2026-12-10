@@ -1,0 +1,28 @@
+{
+  "name": "centaur",
+  "version": "1.0.0",
+  "description": "Your messages in Centaur on this Mac, for Claude: read them, and leave drafts that only you send.",
+  "author": {
+    "name": "General Capability",
+    "url": "https://centaurmessage.com"
+  },
+  "homepage": "https://centaurmessage.com",
+  "keywords": [
+    "messages",
+    "inbox",
+    "imessage",
+    "mail",
+    "local",
+    "macos"
+  ],
+  "privacy_policies": [
+    "https://centaurmessage.com/privacy"
+  ],
+  "mcpServers": "./.mcp.json",
+  "network": {
+    "hosts": [
+      "127.0.0.1"
+    ]
+  },
+  "license": "MIT"
+}

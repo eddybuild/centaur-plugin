@@ -1,0 +1,40 @@
+{
+  "name": "centaur",
+  "version": "1.0.0",
+  "description": "Your messages in Centaur on this Mac, for ChatGPT and Codex: read them, and leave drafts that only you send.",
+  "author": {
+    "name": "General Capability",
+    "url": "https://centaurmessage.com"
+  },
+  "homepage": "https://centaurmessage.com",
+  "license": "MIT",
+  "keywords": [
+    "messages",
+    "inbox",
+    "imessage",
+    "mail",
+    "local",
+    "macos"
+  ],
+  "requires_local_executor": true,
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Centaur",
+    "shortDescription": "Your messages in Centaur, on your Mac",
+    "longDescription": "ChatGPT and Codex read the conversations Centaur holds on this Mac and, when you turn writing on in Centaur, leaves a draft, a note or one line for you. Nothing here sends: a draft goes only when you press Return in Centaur yourself. It works while Centaur is open and Read by your agents is on (Centaur: Settings, Connectors, Your agent). It reaches Centaur on this Mac and nothing else.",
+    "developerName": "General Capability",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://centaurmessage.com",
+    "privacyPolicyURL": "https://centaurmessage.com/privacy",
+    "termsOfServiceURL": "https://centaurmessage.com/terms",
+    "defaultPrompt": [
+      "Who is waiting on an answer from me in Centaur?"
+    ],
+    "brandColor": "#000000",
+    "composerIcon": "./icon.png",
+    "logo": "./icon.png",
+    "logoDark": "./icon.png",
+    "screenshots": []
+  }
+}
