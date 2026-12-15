@@ -17,7 +17,7 @@
     "macos"
   ],
   "requires_local_executor": true,
-  "mcpServers": "./mcp.json",
+  "mcpServers": "./.codex-plugin/mcp.json",
   "interface": {
     "displayName": "Centaur",
     "shortDescription": "Your messages in Centaur, on your Mac",
@@ -36,5 +36,6 @@
     "logo": "./icon.png",
     "logoDark": "./icon.png",
     "screenshots": []
-  }
+  },
+  "repository": "https://github.com/eddybuild/centaur-plugin"
 }

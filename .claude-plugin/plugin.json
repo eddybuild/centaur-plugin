@@ -19,10 +19,7 @@
     "https://centaurmessage.com/privacy"
   ],
   "mcpServers": "./.mcp.json",
-  "network": {
-    "hosts": [
-      "127.0.0.1"
-    ]
-  },
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/eddybuild/centaur-plugin",
+  "termsOfServiceUrl": "https://centaurmessage.com/terms"
 }
