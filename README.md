@@ -44,10 +44,12 @@ Reading (listed while Read by your agents is on; each is read only):
 
 | Tool | Title | What it does |
 | --- | --- | --- |
-| `centaur_people` | People in Centaur | The people and groups you talk with, newest first, or only those waiting on you |
+| `centaur_people` | People in Centaur | The people and groups you talk with, newest first, or only those waiting on you, or those who wrote to you by when each last did; each says when they last wrote |
 | `centaur_search` | Search messages in Centaur | The messages and mails that hold some words |
 | `centaur_conversation` | Read a conversation in Centaur | One conversation, every line with when, who and where |
 | `centaur_wait` | Wait for new messages in Centaur | Waits for something new someone sent you, and gives it |
+| `centaur_memory` | What Centaur knows about the person | What Centaur has learned about you: what you said about yourself, and its own reading of you. Asked again with the cursor it gave, only what is new |
+| `centaur_person_memory` | What Centaur knows about one of their people | What Centaur has learned about one person you talk with, each fact with the words it rests on, or what it learned about anyone since a cursor |
 
 Writing (listed only while Written by your agents is also on; each changes your Centaur, so each is marked
 destructive and Claude asks before it runs one; none sends anything to anyone):
