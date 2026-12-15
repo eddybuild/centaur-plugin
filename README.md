@@ -17,14 +17,14 @@ Return in Centaur yourself.
 In Claude Code:
 
 ```
-/plugin marketplace add <this repository>
+/plugin marketplace add eddybuild/centaur-plugin
 /plugin install centaur@centaur
 ```
 
 In Codex (the ChatGPT app's Codex, or its command line):
 
 ```
-codex plugin marketplace add <this repository>
+codex plugin marketplace add eddybuild/centaur-plugin
 codex plugin add centaur@centaur
 ```
 
