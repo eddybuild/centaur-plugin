@@ -9,7 +9,7 @@
     {
       "name": "centaur",
       "source": "./",
-      "description": "Your messages in Centaur on this Mac, for Claude: read them, and leave drafts that only you send."
+      "description": "Your messages in Centaur on this Mac, for Claude: read them, leave drafts, and send only if you turn that on."
     }
   ]
 }

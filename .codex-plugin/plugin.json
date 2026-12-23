@@ -1,7 +1,7 @@
 {
   "name": "centaur",
   "version": "1.0.0",
-  "description": "Your messages in Centaur on this Mac, for ChatGPT and Codex: read them, and leave drafts that only you send.",
+  "description": "Your messages in Centaur on this Mac, for ChatGPT and Codex: read them, leave drafts, and send only if you turn that on.",
   "author": {
     "name": "General Capability",
     "url": "https://centaurmessage.com"
@@ -21,7 +21,7 @@
   "interface": {
     "displayName": "Centaur",
     "shortDescription": "Your messages in Centaur, on your Mac",
-    "longDescription": "ChatGPT and Codex read the conversations Centaur holds on this Mac and, when you turn writing on in Centaur, leaves a draft, a note or one line for you. Nothing here sends: a draft goes only when you press Return in Centaur yourself. It works while Centaur is open and Read by your agents is on (Centaur: Settings, Connectors, Your agent). It reaches Centaur on this Mac and nothing else.",
+    "longDescription": "ChatGPT and Codex read the conversations Centaur holds on this Mac and, when you turn writing on in Centaur, leaves a draft, a note or one line for you. Nothing here sends unless you turn on Sent by your agents, which starts off: a draft goes only when you press Return in Centaur yourself. It works while Centaur is open and Read by your agents is on (Centaur: Settings, Connectors, Your agent). It reaches Centaur on this Mac and nothing else.",
     "developerName": "General Capability",
     "category": "Productivity",
     "capabilities": [],
