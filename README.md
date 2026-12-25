@@ -58,7 +58,7 @@ destructive and Claude asks before it runs one; none sends anything to anyone):
 
 | Tool | Title | What it does |
 | --- | --- | --- |
-| `centaur_draft` | Leave a draft in Centaur | Leaves a draft in one person's message box; it goes only by your own Return |
+| `centaur_draft` | Leave a draft in Centaur | Leaves a draft in one person's message box, with one file of this Mac as its attachment when `file` names one; it goes only by your own Return |
 | `centaur_note` | Keep a note on a person in Centaur | Keeps one short note on a person's record |
 | `centaur_clear` | Clear a conversation from the inbox in Centaur | Takes someone out of your inbox without answering, or puts them back |
 | `centaur_snooze` | Snooze a conversation in Centaur | Snoozes one conversation until a time |
@@ -88,7 +88,7 @@ Sending (listed only while Sent by your agents is on, a switch of its own, off u
 
 ## Privacy Policy
 
-Centaur's Privacy Policy is at https://centaurmessage.com/privacy, and its Terms at https://centaurmessage.com/terms.
+Centaur's Privacy Policy is at https://eddy.build/centaur/privacy, and its Terms at https://eddy.build/centaur/terms.
 
 What this plugin itself does, as its code does it:
 
@@ -103,4 +103,4 @@ What this plugin itself does, as its code does it:
 
 ## Support
 
-https://centaurmessage.com/support
+https://eddy.build/centaur/support

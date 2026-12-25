@@ -3,7 +3,7 @@
   "description": "Centaur, the messaging app on your Mac, for Claude Code.",
   "owner": {
     "name": "General Capability",
-    "url": "https://centaurmessage.com/support"
+    "url": "https://eddy.build/centaur/support"
   },
   "plugins": [
     {

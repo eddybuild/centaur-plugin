@@ -4,9 +4,9 @@
   "description": "Your messages in Centaur on this Mac, for Claude: read them, leave drafts, and send only if you turn that on.",
   "author": {
     "name": "General Capability",
-    "url": "https://centaurmessage.com"
+    "url": "https://eddy.build/centaur"
   },
-  "homepage": "https://centaurmessage.com",
+  "homepage": "https://eddy.build/centaur",
   "keywords": [
     "messages",
     "inbox",
@@ -16,11 +16,11 @@
     "macos"
   ],
   "privacy_policies": [
-    "https://centaurmessage.com/privacy"
+    "https://eddy.build/centaur/privacy"
   ],
   "mcpServers": "./.mcp.json",
   "license": "MIT",
   "repository": "https://github.com/eddybuild/centaur-plugin",
-  "termsOfServiceUrl": "https://centaurmessage.com/terms",
+  "termsOfServiceUrl": "https://eddy.build/centaur/terms",
   "documentationUrl": "https://github.com/eddybuild/centaur-plugin#readme"
 }

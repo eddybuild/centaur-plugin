@@ -4,9 +4,9 @@
   "description": "Your messages in Centaur on this Mac, for ChatGPT and Codex: read them, leave drafts, and send only if you turn that on.",
   "author": {
     "name": "General Capability",
-    "url": "https://centaurmessage.com"
+    "url": "https://eddy.build/centaur"
   },
-  "homepage": "https://centaurmessage.com",
+  "homepage": "https://eddy.build/centaur",
   "license": "MIT",
   "keywords": [
     "messages",
@@ -25,9 +25,9 @@
     "developerName": "General Capability",
     "category": "Productivity",
     "capabilities": [],
-    "websiteURL": "https://centaurmessage.com",
-    "privacyPolicyURL": "https://centaurmessage.com/privacy",
-    "termsOfServiceURL": "https://centaurmessage.com/terms",
+    "websiteURL": "https://eddy.build/centaur",
+    "privacyPolicyURL": "https://eddy.build/centaur/privacy",
+    "termsOfServiceURL": "https://eddy.build/centaur/terms",
     "defaultPrompt": [
       "Who is waiting on an answer from me in Centaur?"
     ],
