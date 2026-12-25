@@ -21,6 +21,8 @@
   "mcpServers": "./.mcp.json",
   "license": "MIT",
   "repository": "https://github.com/eddybuild/centaur-plugin",
+  "privacyPolicyUrl": "https://eddy.build/centaur/privacy",
   "termsOfServiceUrl": "https://eddy.build/centaur/terms",
+  "supportUrl": "https://eddy.build/centaur/support",
   "documentationUrl": "https://github.com/eddybuild/centaur-plugin#readme"
 }
