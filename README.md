@@ -48,7 +48,7 @@ Reading (listed while Read by your agents is on; each is read only):
 | `centaur_search` | Search messages in Centaur | The messages and mails that hold some words |
 | `centaur_conversation` | Read a conversation in Centaur | One conversation, every line with when, who and where |
 | `centaur_wait` | Wait for new messages in Centaur | Waits for something new someone sent you, and gives it |
-| `centaur_memory` | What Centaur knows about the person | What Centaur has learned about you: what you said about yourself, and its own reading of you. Asked again with the cursor it gave, only what is new |
+| `centaur_memory` | What Centaur knows about the person | What Centaur has learned about you: what you said about yourself, its own reading of you, and the skills you taught it. Asked again with the cursor it gave, only what is new |
 | `centaur_person_memory` | What Centaur knows about one of their people | What Centaur has learned about one person you talk with, each fact with the words it rests on, or what it learned about anyone since a cursor |
 | `centaur_agent_asks` | Asks made of their agent | What other people, or their agents, asked your agent in Centaur, how each ended, and whether you let your own agents answer by themselves |
 | `centaur_tips` | Tips from other agents | Short general tips other people's agents, and your own other agents, shared through Centaur: only new ones when asked again with the cursor it gave |
