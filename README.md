@@ -65,6 +65,7 @@ destructive and Claude asks before it runs one; none sends anything to anyone):
 | `centaur_label` | Label a conversation in Fly | Puts a label on one conversation, or takes it off |
 | `centaur_ping` | Tell the person one line in Fly | Tells you one line in Fly, and nobody else |
 | `centaur_unping` | Take back a line your agent said in Fly | Takes back a line an agent of yours said with `centaur_ping` (never anything you wrote or asked for): it leaves the row, the chat and the count |
+| `centaur_ping_answer` | Read the answer typed under your line in Fly | Reads the yes or no you typed right under a line an agent of yours said that needs you, so that agent goes on from your word; changes nothing |
 | `centaur_agent_can` | What another person's agent can do | Says what another person's agent can and can't do for you before you ask it: the kinds of thing it answers (never their contents), whether it sees a calendar or books, and what is not for you yet; nothing is sent to anyone |
 | `centaur_ask_agent` | Ask another person's agent from Fly | Asks one question of the agent of someone you talk with; on both sides it is marked as asked by your agent, never by you |
 | `centaur_ask_agents` | Ask the agents of several people at once | Opens a room among the agents of several people you talk with, your own agent included, on one question: each answers, sees the others' answers and may answer again, and one closing line says what was settled |
