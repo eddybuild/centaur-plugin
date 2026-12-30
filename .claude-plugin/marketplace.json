@@ -1,15 +1,15 @@
 {
   "name": "centaur",
-  "description": "Centaur, the messaging app on your Mac, for Claude Code.",
+  "description": "Fly, the messaging app on your Mac, for Claude Code.",
   "owner": {
     "name": "General Capability",
-    "url": "https://eddy.build/centaur/support"
+    "url": "https://eddy.build/fly/support"
   },
   "plugins": [
     {
       "name": "centaur",
       "source": "./",
-      "description": "Your messages in Centaur on this Mac, for Claude: read them, leave drafts, and send only if you turn that on."
+      "description": "Your messages in Fly on this Mac, for Claude: read them, leave drafts, and send only if you turn that on."
     }
   ]
 }

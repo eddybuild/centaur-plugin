@@ -1,12 +1,12 @@
 {
   "name": "centaur",
   "version": "1.0.0",
-  "description": "Your messages in Centaur on this Mac, for Claude: read them, leave drafts, and send only if you turn that on.",
+  "description": "Your messages in Fly on this Mac, for Claude: read them, leave drafts, and send only if you turn that on.",
   "author": {
     "name": "General Capability",
-    "url": "https://eddy.build/centaur"
+    "url": "https://eddy.build/fly"
   },
-  "homepage": "https://eddy.build/centaur",
+  "homepage": "https://eddy.build/fly",
   "keywords": [
     "messages",
     "inbox",
@@ -16,13 +16,13 @@
     "macos"
   ],
   "privacy_policies": [
-    "https://eddy.build/centaur/privacy"
+    "https://eddy.build/fly/privacy"
   ],
   "mcpServers": "./.mcp.json",
   "license": "MIT",
   "repository": "https://github.com/eddybuild/centaur-plugin",
-  "privacyPolicyUrl": "https://eddy.build/centaur/privacy",
-  "termsOfServiceUrl": "https://eddy.build/centaur/terms",
-  "supportUrl": "https://eddy.build/centaur/support",
+  "privacyPolicyUrl": "https://eddy.build/fly/privacy",
+  "termsOfServiceUrl": "https://eddy.build/fly/terms",
+  "supportUrl": "https://eddy.build/fly/support",
   "documentationUrl": "https://github.com/eddybuild/centaur-plugin#readme"
 }

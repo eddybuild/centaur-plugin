@@ -1,12 +1,12 @@
 {
   "name": "centaur",
   "version": "1.0.0",
-  "description": "Your messages in Centaur on this Mac, for ChatGPT and Codex: read them, leave drafts, and send only if you turn that on.",
+  "description": "Your messages in Fly on this Mac, for ChatGPT and Codex: read them, leave drafts, and send only if you turn that on.",
   "author": {
     "name": "General Capability",
-    "url": "https://eddy.build/centaur"
+    "url": "https://eddy.build/fly"
   },
-  "homepage": "https://eddy.build/centaur",
+  "homepage": "https://eddy.build/fly",
   "license": "MIT",
   "keywords": [
     "messages",
@@ -19,17 +19,17 @@
   "requires_local_executor": true,
   "mcpServers": "./.codex-plugin/mcp.json",
   "interface": {
-    "displayName": "Centaur",
-    "shortDescription": "Your messages in Centaur, on your Mac",
-    "longDescription": "ChatGPT and Codex read the conversations Centaur holds on this Mac and, when you turn writing on in Centaur, leaves a draft, a note or one line for you. Nothing here sends unless you turn on Sent by your agents, which starts off: a draft goes only when you press Return in Centaur yourself. It works while Centaur is open and Read by your agents is on (Centaur: Settings, Connectors, Your agent). It reaches Centaur on this Mac and nothing else.",
+    "displayName": "Fly",
+    "shortDescription": "Your messages in Fly, on your Mac",
+    "longDescription": "ChatGPT and Codex read the conversations Fly holds on this Mac and, when you turn writing on in Fly, leaves a draft, a note or one line for you. Nothing here sends unless you turn on Sent by your agents, which starts off: a draft goes only when you press Return in Fly yourself. It works while Fly is open and Read by your agents is on (Fly: Settings, Connectors, Your agent). It reaches Fly on this Mac and nothing else.",
     "developerName": "General Capability",
     "category": "Productivity",
     "capabilities": [],
-    "websiteURL": "https://eddy.build/centaur",
-    "privacyPolicyURL": "https://eddy.build/centaur/privacy",
-    "termsOfServiceURL": "https://eddy.build/centaur/terms",
+    "websiteURL": "https://eddy.build/fly",
+    "privacyPolicyURL": "https://eddy.build/fly/privacy",
+    "termsOfServiceURL": "https://eddy.build/fly/terms",
     "defaultPrompt": [
-      "Who is waiting on an answer from me in Centaur?"
+      "Who is waiting on an answer from me in Fly?"
     ],
     "brandColor": "#000000",
     "composerIcon": "./icon.png",
